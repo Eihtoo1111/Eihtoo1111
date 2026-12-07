@@ -3,9 +3,9 @@
 **Data Science & Analytics student @ Seneca Polytechnic** · Toronto, Canada<br>
 Junior Data Analyst @ CPE · Burmese/English interpreter
 
-**Open to Summer 2027 co-op roles** (finance, banking, investment, risk & fraud analysis, management)
+**Focus:** financial analysis, risk management and investment analytics
 
-> I like data work that ends in a decision: *should we buy this building, which transactions need a second look, which customers are at risk?* My projects start from a business question, check the numbers twice, and say plainly what the data can and can't tell you.
+> I use data to answer business questions: *is this property worth the price, which transactions need a second look, which customers carry the most risk?* Each project states the question, the method and the result, including what the data can't tell you.
 
 ---
 
@@ -79,10 +79,10 @@ Counts word frequency in text files using a custom hash table.<br>
 
 ---
 
-### Right now
+### Currently working on
 
-- 🧠 Building neural network classifiers in PyTorch: [Coffee Quality Neural Network](https://github.com/Eihtoo1111/BDA500-Coffee-Quality-Neural-Network) (I own the regularization and training experiments)
-- 🎯 Looking for a Summer 2027 co-op in finance, banking, investment or risk
+- 🧠 [Coffee Quality Neural Network](https://github.com/Eihtoo1111/BDA500-Coffee-Quality-Neural-Network): PyTorch classifiers; I lead the regularization and training experiments
+- 📊 Deepening skills in financial modeling, credit and fraud risk analytics, and portfolio analysis
 
 ---
 
