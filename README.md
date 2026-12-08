@@ -68,11 +68,38 @@ Counts word frequency in text files using a custom hash table.<br>
 
 ---
 
+### Team projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+#### 📡 Co-op Radar Canada
+**[co-op-radar-canada](https://github.com/suryalionael/co-op-radar-canada)** · with [Lionael Surya](https://github.com/suryalionael) · [live site](https://co-op-radar-canada.vercel.app)<br>
+Daily pipeline that pulls Canadian student postings from public job-board APIs, extracts term, duration and province with rule-based extractors, and publishes a free searchable site.<br>
+**My part:** grew the employer list to 135 job boards, added and fixed monitoring for student program pages (incl. 20 finance and tech programs), and built the posting submission form.<br>
+`Python` `DuckDB` `GitHub Actions`
+
+</td>
+<td width="50%" valign="top">
+
+#### 📰 Topic Modelling on CNN News
+**bdm550-topic-modelling** (private) · with [Lionael Surya](https://github.com/suryalionael)<br>
+Compares LSA and LDA topic models on 37,877 CNN articles (2011–2022) and tracks how topics changed from 2012 to 2021.<br>
+**My part:** the LDA model (13 topics, c_v coherence 0.702, the higher of the two models) and a Dynamic Topic Model showing topic shifts year by year.<br>
+`Python` `gensim` `NLTK` `NLP`
+
+</td>
+</tr>
+</table>
+
+---
+
 ### Toolbox
 
 | | |
 |---|---|
-| **Analysis & ML** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white) |
+| **Analysis & ML** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white) ![NLP](https://img.shields.io/badge/NLP%20(gensim%2C%20NLTK)-4B8BBE?style=flat-square) |
 | **Data & big data** | ![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white) ![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white) ![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white) ![MongoDB](https://img.shields.io/badge/NoSQL%20(MongoDB)-47A248?style=flat-square&logo=mongodb&logoColor=white) |
 | **Reporting & finance** | ![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white) ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black) ![Financial modeling](https://img.shields.io/badge/Financial%20modeling-1F4E79?style=flat-square) |
 | **Workflow** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) |
