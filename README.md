@@ -1,7 +1,8 @@
 # Hi, I'm Ei Htoo Khaing 
 
 **Data Science & Analytics student @ Seneca Polytechnic** · Toronto, Canada<br>
-Junior Data Analyst @ CPE 
+Junior Data Analyst @ CPE<br>
+**Portfolio:** [eihtoo1111.github.io](https://eihtoo1111.github.io)
 
 **Focus:** financial analysis, risk management and investment analytics
 
